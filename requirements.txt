@@ -1,0 +1,9 @@
+gradio
+transformers
+gTTS
+openai
+torch
+scikit-learn
+sentencepiece
+numpy
+pandas
